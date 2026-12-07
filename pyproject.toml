@@ -4,21 +4,24 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "qbp"
-version = "0.1.0"
+version = "1.0.0"
 description = "A library facilitating the generation of phase diagrams of quantum simulations of fermionic Hamiltonians."
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.10"
 authors = [
-    { name = "Adam Godel", email = "adam.g@thewiser.org" },
-    { name = "Adrian Acosta", email = "adrian.a@thewiser.org" },
-    { name = "Maggie Bao", email = "maggie.b@thewiser.org" },
-    { name = "Connor Howe", email = "connor.h@thewiser.org" },
+    { name = "Adam Godel" },
+    { name = "Adrian Acosta" },
+    { name = "Maggie Bao" },
+    { name = "Connor Howe" },
     { name = "Sarah Chehade" },
     { name = "Vardaan Sahgal" },
     { name = "Joan Étude Arrow" },
     { name = "Brian J. McDermott" },
+]
+maintainers = [
+    { name = "Adam Godel", email = "adam.g@thewiser.org" },
 ]
 keywords = ["quantum", "qiskit", "majorana", "topological", "vqe", "iqpe"]
 classifiers = [
