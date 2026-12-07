@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "qbp"
 version = "1.0.0"
-description = "A library facilitating the generation of phase diagrams of quantum simulations of fermionic Hamiltonians."
+description = "A library facilitating the generation and benchmarking of quantum phase diagrams of topological and correlated lattice models as well as HamLib problem Hamiltonians."
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
