@@ -30,6 +30,8 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Operating System :: OS Independent",
 ]
 dependencies = [
     "h5py>=3",
@@ -54,6 +56,13 @@ parallel = ["threadpoolctl>=3.0"]
 gpu-cuda = ["cupy-cuda12x>=13.0"]
 gpu-torch = ["torch>=2.0"]
 iqm = ["iqm-client[qiskit]>=34", "python-dotenv>=1.0"]
+m3 = ["mthree>=3.0"]
+
+[project.urls]
+Homepage = "https://quantumbenchphase.org"
+Documentation = "https://quantumbenchphase.org"
+Source = "https://github.com/Quantum-Solutions-Launchpad/Quantum-Bench-Phase"
+Issues = "https://github.com/Quantum-Solutions-Launchpad/Quantum-Bench-Phase/issues"
 
 [project.scripts]
 qbp = "qbp._cli:main"
