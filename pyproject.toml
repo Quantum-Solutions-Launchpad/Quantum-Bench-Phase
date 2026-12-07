@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,11 +7,18 @@ name = "qbp"
 version = "0.1.0"
 description = "A library facilitating the generation of phase diagrams of quantum simulations of fermionic Hamiltonians."
 readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.10"
 authors = [
     { name = "Adam Godel", email = "adam.g@thewiser.org" },
     { name = "Adrian Acosta", email = "adrian.a@thewiser.org" },
     { name = "Maggie Bao", email = "maggie.b@thewiser.org" },
+    { name = "Connor Howe", email = "connor.h@thewiser.org" },
+    { name = "Sarah Chehade" },
+    { name = "Vardaan Sahgal" },
+    { name = "Joan Étude Arrow" },
+    { name = "Brian J. McDermott" },
 ]
 keywords = ["quantum", "qiskit", "majorana", "topological", "vqe", "iqpe"]
 classifiers = [
@@ -56,4 +63,12 @@ where = ["."]
 include = ["qbp*"]
 
 [tool.setuptools.package-data]
-qbp = ["julia-dmrg/*.jl", "julia-dmrg/*.toml", "models/*.yaml", "models/*.yml"]
+qbp = [
+    "julia-dmrg/*.jl",
+    "julia-dmrg/*.toml",
+    "julia-dmrg/sysimage/*.sh",
+    "julia-dmrg/sysimage/*.jl",
+    "julia-dmrg/sysimage/*.json",
+    "models/*.yaml",
+    "models/*.yml",
+]
