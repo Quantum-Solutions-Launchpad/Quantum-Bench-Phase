@@ -6,6 +6,8 @@ QBP supports six built-in tight binding models—each 2D model available on seve
 
 The library is packaged as both a Python API and a command-line interface. Both support the same features, so use the one you're more comfortable with.
 
+If you use QBP in your research, please [cite our paper](citing.md).
+
 ```{toctree}
 :caption: Getting Started
 :maxdepth: 1
@@ -69,4 +71,5 @@ more-examples/mitigation/overview
 :maxdepth: 1
 
 contributing
+citing
 ```
