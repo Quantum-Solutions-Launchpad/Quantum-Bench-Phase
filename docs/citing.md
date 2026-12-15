@@ -3,9 +3,9 @@
 If you use QBP in your work, please cite the paper that introduces the library:
 
 > **QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams**<br>
-> Adam Godel, Adrian Acosta, Maggie Bao, Connor Howe, Sarah Chehade, Vardaan Sahgal, Joan Étude Arrow, and Brian J. McDermott<br>
+> Adam Godel, Adrian Acosta, Maggie Bao, Connor Howe, Shannen Espinosa, Sarah Chehade, Vardaan Sahgal, Joan Étude Arrow, and Brian J. McDermott<br>
 > arXiv:2612.15933 [quant-ph] (2026)<br>
-> [Abstract](https://arxiv.org/abs/2612.15933) · [PDF](https://arxiv.org/pdf/2612.15933) · [HTML](https://arxiv.org/html/2612.15933v1)
+> [Abstract](https://arxiv.org/abs/2612.15933) · [PDF](https://arxiv.org/pdf/2612.15933) · [HTML](https://arxiv.org/html/2612.15933)
 
 ## About the Paper
 
@@ -18,7 +18,7 @@ The paper presents the design of QBP, where model, geometry, observable, method,
 ```{code-block} bibtex
 @misc{godel2026quantumbenchphase,
   title         = {{QuantumBenchPhase}: A quantum simulation and benchmarking library for generating phase diagrams},
-  author        = {Godel, Adam and Acosta, Adrian and Bao, Maggie and Howe, Connor and Chehade, Sarah and Sahgal, Vardaan and Arrow, Joan {\'E}tude and McDermott, Brian J.},
+  author        = {Godel, Adam and Acosta, Adrian and Bao, Maggie and Howe, Connor and Espinosa, Shannen and Chehade, Sarah and Sahgal, Vardaan and Arrow, Joan {\'E}tude and McDermott, Brian J.},
   year          = {2026},
   eprint        = {2612.15933},
   archivePrefix = {arXiv},
@@ -30,7 +30,7 @@ The paper presents the design of QBP, where model, geometry, observable, method,
 
 ## Plain Text
 
-A. Godel, A. Acosta, M. Bao, C. Howe, S. Chehade, V. Sahgal, J. É. Arrow, and B. J. McDermott, "QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams," arXiv:2612.15933 (2026).
+A. Godel, A. Acosta, M. Bao, C. Howe, S. Espinosa, S. Chehade, V. Sahgal, J. É. Arrow, and B. J. McDermott, "QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams," arXiv:2612.15933 (2026).
 
 ## Related Work
 
